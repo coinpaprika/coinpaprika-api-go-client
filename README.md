@@ -127,7 +127,7 @@ Looking for other ways to integrate crypto data? Check out these tools:
 
 - **[Coinpaprika CLI](https://github.com/coinpaprika/coinpaprika-cli)**: crypto market data from your terminal. 12,000+ cryptocurrencies, 350+ exchanges, prices, OHLCV. Free tier included.
 - **[Coinpaprika MCP Server](https://github.com/coinpaprika/coinpaprika-mcp)**: plug crypto market data directly into AI assistants like Claude. 30+ tools, no API key needed to get started.
-- **[DexPaprika](https://dexpaprika.com)**: DEX data across 36 chains and 230+ DEXes, over 96% of on-chain DEX volume. If you need on-chain trading data, pools, or token prices, start here.
+- **[DexPaprika](https://dexpaprika.com)**: DEX data across 35 chains and 230+ DEXes, over 96% of on-chain DEX volume. If you need on-chain trading data, pools, or token prices, start here.
 
 ## License
 
