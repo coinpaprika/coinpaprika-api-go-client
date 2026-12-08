@@ -85,9 +85,6 @@ Check out the [`./examples`](./examples) directory.
 - [x] Get today OHLCV
 - [x] Get ID mappings (Business+)
 
-### People
-- [x] Get people by ID
-
 ### Tags
 - [x] List tags
 - [x] Get tag by ID

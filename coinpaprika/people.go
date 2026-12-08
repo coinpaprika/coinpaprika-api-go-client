@@ -6,6 +6,11 @@ import (
 )
 
 // PeopleService is used to get data about people.
+//
+// Deprecated: the CoinPaprika API no longer serves /v1/people/{id}, so every
+// call to GetByID returns a 404 error. This service will be removed in the
+// next major version. Person data is still available in the team array of
+// Coins.GetByID and in the people array of Search results.
 type PeopleService service
 
 // Position represents person position with relation to specific coin.
@@ -33,6 +38,9 @@ type Person struct {
 }
 
 // GetByID gets person by person id (eg. vitalik-buterin).
+//
+// Deprecated: the CoinPaprika API no longer serves /v1/people/{id}. Calls
+// return a 404 error. This method will be removed in the next major version.
 func (s *PeopleService) GetByID(personID string) (person *Person, err error) {
 	encodedPersonID, err := encodePathSegment(personID)
 	if err != nil {
