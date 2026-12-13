@@ -118,13 +118,15 @@ Check out the [`./examples`](./examples) directory.
 - [x] Get ID changelog (Starter+)
 
 
-## Other Coinpaprika Tools
+## More from CoinPaprika and DexPaprika
 
-Looking for other ways to integrate crypto data? Check out these tools:
+- MCP servers for AI assistants: [dexpaprika-mcp](https://github.com/coinpaprika/dexpaprika-mcp) for DEX data across 35 chains, [coinpaprika-mcp](https://github.com/coinpaprika/coinpaprika-mcp) for market data on 12,000+ coins
+- Command line: [dexpaprika-cli](https://github.com/coinpaprika/dexpaprika-cli), [coinpaprika-cli](https://github.com/coinpaprika/coinpaprika-cli)
+- DexPaprika SDKs: [Python](https://github.com/coinpaprika/dexpaprika-sdk-python), [TypeScript](https://github.com/coinpaprika/dexpaprika-sdk-ts), [Go](https://github.com/coinpaprika/dexpaprika-sdk-go), [PHP](https://github.com/coinpaprika/dexpaprika-sdk-php), [Rust](https://github.com/coinpaprika/dexpaprika-sdk-rust)
+- CoinPaprika clients: [Node.js](https://github.com/coinpaprika/coinpaprika-api-nodejs-client), [Python](https://github.com/coinpaprika/coinpaprika-api-python-client), Go, [Swift](https://github.com/coinpaprika/coinpaprika-api-swift-client), [Kotlin](https://github.com/coinpaprika/coinpaprika-api-kotlin-client), [PHP](https://github.com/coinpaprika/coinpaprika-api-php-client)
+- [Claude Code skills](https://github.com/coinpaprika/skills) for both APIs
 
-- **[Coinpaprika CLI](https://github.com/coinpaprika/coinpaprika-cli)**: crypto market data from your terminal. 12,000+ cryptocurrencies, 350+ exchanges, prices, OHLCV. Free tier included.
-- **[Coinpaprika MCP Server](https://github.com/coinpaprika/coinpaprika-mcp)**: plug crypto market data directly into AI assistants like Claude. 30+ tools, no API key needed to get started.
-- **[DexPaprika](https://dexpaprika.com)**: DEX data across 35 chains and 230+ DEXes, over 96% of on-chain DEX volume. If you need on-chain trading data, pools, or token prices, start here.
+If this project saves you time, a star on GitHub helps other developers find it.
 
 ## License
 
