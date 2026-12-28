@@ -7,7 +7,7 @@
 
 ## Usage
 
-This library provides convenient way to use [coinpaprika.com API](https://api.coinpaprika.com/) in Go.
+This library provides convenient way to use [coinpaprika.com API](https://docs.coinpaprika.com) in Go.
 
 [Coinpaprika](https://coinpaprika.com) delivers full market data to the world of crypto: coin prices, volumes, market caps, ATHs, return rates and more.
 
